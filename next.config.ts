@@ -1,4 +1,3 @@
-// next.config.ts  – racine du projet
 import withTM from 'next-transpile-modules';
 
 const withTranspile = withTM(
