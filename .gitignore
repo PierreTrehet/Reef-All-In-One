@@ -22,3 +22,7 @@ yarn-error.log*
 # System files
 .DS_Store
 .cache/
+
+# Turborepo
+.turbo/
+*.tsbuildinfo

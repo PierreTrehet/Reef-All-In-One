@@ -1,0 +1,40 @@
+@import "./theme.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-sans);
+  }
+
+  ::selection {
+    background-color: rgb(var(--reef-secondary-200) / 0.45);
+    color: rgb(var(--reef-foreground));
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(90deg, rgb(var(--reef-primary-300)), rgb(var(--reef-secondary-400)));
+  }
+
+  .glass-panel {
+    background: linear-gradient(
+        135deg,
+        rgb(var(--reef-surface) / 0.72),
+        rgb(var(--reef-surface) / 0.45)
+      ),
+      rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(var(--reef-border), 0.75);
+    box-shadow: 0 38px 120px rgba(var(--reef-shadow), 0.35);
+  }
+}

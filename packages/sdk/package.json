@@ -1,0 +1,33 @@
+{
+  "name": "@ra1o/sdk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "typecheck": "tsc --project tsconfig.json --noEmit",
+    "test:unit": "vitest run"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "peerDependencies": {
+    "@tanstack/react-query": "^5.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "zustand": "^5.0.0"
+  },
+  "devDependencies": {
+    "@ra1o/types": "workspace:*",
+    "@reef-chain/react-lib": "^5.0.2",
+    "@reef-chain/util-lib": "^3.0.0",
+    "@tanstack/react-query": "^5.81.5",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "rxjs": "^7.8.2",
+    "vitest": "^2.0.0",
+    "zustand": "^5.0.6"
+  }
+}

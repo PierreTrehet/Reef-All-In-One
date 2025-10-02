@@ -1,0 +1,58 @@
+{
+  "layout": {
+    "title": "Reef All-in-One",
+    "description": "L'expérience Reefchain unifiée"
+  },
+  "navigation": {
+    "wallet": "Portefeuille",
+    "swap": "Échange",
+    "staking": "Staking",
+    "bridge": "Bridge",
+    "store": "App Store",
+    "analytics": "Analytics",
+    "explorer": "Explorateur",
+    "social": "Social",
+    "docs": "Docs"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Jalon M3",
+      "title": "Portefeuille & swap unifiés",
+      "subtitle": "Des flux non-custodiaux associés à un trading Reefswap piloté par les cotations sous le thème Reef Radiance."
+    },
+    "cta": {
+      "getStarted": "Explorer les modules",
+      "viewDocs": "Voir la documentation"
+    },
+    "tabs": {
+      "designSystem": "Design system",
+      "sdk": "SDK cœur",
+      "appShell": "Socle d'app"
+    },
+    "cards": {
+      "components": {
+        "title": "Librairie de composants",
+        "description": "Primitives UI Reef Radiance réutilisables avec interactions accessibles."
+      },
+      "types": {
+        "title": "Cœur typé",
+        "description": "Schémas Zod pour tokens, portefeuilles, swaps, staking, bridge, store, analytics, explorer & social."
+      },
+      "providers": {
+        "title": "Intelligence d'échange",
+        "description": "Découverte de routes, cotations avec slippage et approvals Reefswap reliés à l'état du portefeuille."
+      }
+    }
+  },
+  "theme": {
+    "toggle": "Thème",
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Système"
+  },
+  "localeSwitch": {
+    "label": "Langue",
+    "en": "English",
+    "fr": "Français"
+  }
+}

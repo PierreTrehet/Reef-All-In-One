@@ -1,0 +1,41 @@
+{
+  "extends": "@ra1o/config/tsconfig",
+  "compilerOptions": {
+    "target": "ES2020",
+    "jsx": "preserve",
+    "noEmit": true,
+    "allowJs": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ],
+      "@ra1o/ui": [
+        "../../packages/ui/src"
+      ],
+      "@ra1o/sdk": [
+        "../../packages/sdk/src"
+      ],
+      "@ra1o/types": [
+        "../../packages/types/src"
+      ],
+      "@ra1o/testing": [
+        "../../packages/testing/src"
+      ]
+    },
+    "incremental": true
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

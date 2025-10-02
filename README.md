@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Reef All-in-One (RA1O)
 
-## Getting Started
+Monorepo for the Reef All-in-One dApp. The goal is to deliver a unified experience for wallet, swap, staking, bridge, explorer, analytics, app store, and social features on Reefchain.
 
-First, run the development server:
+## Toolchain
+
+- Node.js 20 LTS
+- Yarn 4.9.2 (node-modules linker)
+- Turborepo for task orchestration
+
+Install dependencies once you have Yarn 4.9.2 available:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+yarn install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Workspace Layout
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+apps/
+  web/            # Next.js 14 application (App Router)
+packages/
+  config/         # Shared ESLint/Tailwind/TypeScript presets
+  sdk/            # Shared data access layer (skeleton)
+  types/          # Centralised TypeScript types (skeleton)
+  ui/             # Design system & components (skeleton)
+  testing/        # Test utilities (skeleton)
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Core Scripts
 
-## Learn More
+All scripts are executed through Turborepo from the repository root:
 
-To learn more about Next.js, take a look at the following resources:
+| Command            | Description                                  |
+| ------------------ | -------------------------------------------- |
+| `yarn dev`         | Run development servers (`@ra1o/web`)        |
+| `yarn build`       | Build all packages/apps                      |
+| `yarn lint`        | Lint affected workspaces                     |
+| `yarn typecheck`   | Type-check workspaces                        |
+| `yarn test:unit`   | Run unit test suites (placeholder)           |
+| `yarn test:e2e`    | Run end-to-end tests (placeholder)           |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+To work on the web application only:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+yarn dev --filter=@ra1o/web
+```
 
-## Deploy on Vercel
+## Next Steps
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Populate the shared packages (`packages/*`) with real implementations.
+- Hook lint/typecheck/test pipelines to CI once the suites are ready.
+- Follow the delivery plan in `AGENTS.md` for upcoming milestones.

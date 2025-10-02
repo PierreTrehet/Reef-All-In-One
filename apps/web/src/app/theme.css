@@ -1,0 +1,88 @@
+:root {
+  --reef-background: 14 15 32;
+  --reef-surface: 22 24 46;
+  --reef-foreground: 248 250 255;
+  --reef-muted: 34 37 64;
+  --reef-muted-foreground: 187 195 219;
+  --reef-card: 20 21 40;
+  --reef-card-foreground: 240 242 252;
+  --reef-primary: 118 127 255;
+  --reef-primary-foreground: 16 18 36;
+  --reef-primary-50: 229 232 255;
+  --reef-primary-100: 210 215 255;
+  --reef-primary-200: 170 180 255;
+  --reef-primary-300: 136 149 255;
+  --reef-primary-400: 118 127 255;
+  --reef-primary-500: 104 113 240;
+  --reef-primary-600: 88 97 221;
+  --reef-primary-700: 74 82 206;
+  --reef-primary-800: 63 70 188;
+  --reef-primary-900: 50 55 161;
+  --reef-secondary: 59 211 195;
+  --reef-secondary-foreground: 8 30 28;
+  --reef-secondary-50: 212 248 244;
+  --reef-secondary-100: 182 240 232;
+  --reef-secondary-200: 149 230 219;
+  --reef-secondary-300: 118 221 206;
+  --reef-secondary-400: 92 216 198;
+  --reef-secondary-500: 59 211 195;
+  --reef-secondary-600: 46 178 166;
+  --reef-secondary-700: 36 144 134;
+  --reef-secondary-800: 27 109 100;
+  --reef-secondary-900: 18 73 67;
+  --reef-accent: 104 113 240;
+  --reef-accent-foreground: 248 250 255;
+  --reef-border: 51 54 84;
+  --reef-input: 51 54 84;
+  --reef-ring: 118 127 255;
+  --reef-success: 76 209 149;
+  --reef-success-foreground: 14 38 30;
+  --reef-warning: 255 198 88;
+  --reef-warning-foreground: 41 28 3;
+  --reef-danger: 252 110 110;
+  --reef-danger-foreground: 41 8 8;
+  --reef-info: 112 182 255;
+  --reef-info-foreground: 9 25 46;
+  --reef-overlay: 10 11 26;
+  --reef-radius: 14px;
+  --reef-shadow: 8 10 39;
+  --font-sans: "Inter", "SF Pro Display", "system-ui";
+  --font-mono: "IBM Plex Mono", "SFMono-Regular", "Consolas", "monospace";
+  --font-display: "Syne", "system-ui";
+}
+
+[data-theme='light'] {
+  --reef-background: 246 249 255;
+  --reef-surface: 255 255 255;
+  --reef-foreground: 17 22 43;
+  --reef-muted: 233 240 255;
+  --reef-muted-foreground: 88 100 146;
+  --reef-card: 255 255 255;
+  --reef-card-foreground: 24 32 64;
+  --reef-border: 207 213 246;
+  --reef-input: 207 213 246;
+  --reef-ring: 74 82 206;
+  --reef-overlay: 8 10 38;
+}
+
+[data-theme='dark'] {
+  --reef-background: 10 11 24;
+  --reef-surface: 16 18 34;
+  --reef-foreground: 235 240 255;
+  --reef-muted: 24 26 49;
+  --reef-muted-foreground: 178 188 215;
+  --reef-card: 18 20 39;
+  --reef-card-foreground: 239 244 255;
+  --reef-border: 45 49 76;
+  --reef-input: 45 49 76;
+  --reef-ring: 136 149 255;
+  --reef-overlay: 3 3 12;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}

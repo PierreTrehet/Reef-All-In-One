@@ -1,0 +1,58 @@
+{
+  "layout": {
+    "title": "Reef All-in-One",
+    "description": "Unified Reefchain experience"
+  },
+  "navigation": {
+    "wallet": "Wallet",
+    "swap": "Swap",
+    "staking": "Staking",
+    "bridge": "Bridge",
+    "store": "App Store",
+    "analytics": "Analytics",
+    "explorer": "Explorer",
+    "social": "Social",
+    "docs": "Docs"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Milestone M3",
+      "title": "Wallet & swap experience unified",
+      "subtitle": "Non-custodial wallet flows meet quote-aware Reefswap trading under the Reef Radiance design system."
+    },
+    "cta": {
+      "getStarted": "Explore Modules",
+      "viewDocs": "View documentation"
+    },
+    "tabs": {
+      "designSystem": "Design system",
+      "sdk": "Core SDK",
+      "appShell": "App shell"
+    },
+    "cards": {
+      "components": {
+        "title": "Component library",
+        "description": "Reusable Reef Radiance UI primitives with accessible interactions."
+      },
+      "types": {
+        "title": "Typed domain core",
+        "description": "Zod schemas for tokens, wallets, swaps, staking, bridge, store, analytics, explorer & social."
+      },
+      "providers": {
+        "title": "Swap intelligence",
+        "description": "Route discovery, slippage-aware quoting, and Reefswap approvals wired to wallet state."
+      }
+    }
+  },
+  "theme": {
+    "toggle": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "localeSwitch": {
+    "label": "Language",
+    "en": "English",
+    "fr": "Français"
+  }
+}

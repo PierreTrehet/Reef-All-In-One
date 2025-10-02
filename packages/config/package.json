@@ -1,0 +1,11 @@
+{
+  "name": "@ra1o/config",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./eslint": "./eslint/index.cjs",
+    "./tailwind": "./tailwind/index.cjs",
+    "./tsconfig": "./typescript/base.json"
+  }
+}
